@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartMealService.Client/SmartMealService.Client.csproj" />
+  <Project Path="SmartMealService.ConsoleApp/SmartMealService.ConsoleApp.csproj" />
+  <Project Path="SmartMealService.Tests/SmartMealService.Tests.csproj" />
+  <Project Path="SmartMealService.WpfApp/SmartMealService.WpfApp.csproj" />
+</Solution>
